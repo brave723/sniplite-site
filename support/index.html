@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SnipLite 使用指南与技术支持。了解屏幕录制权限、截图快捷键、长图拼接、录屏导出和文字识别。">
+  <title>使用指南与技术支持｜SnipLite</title>
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header><nav class="wrap" aria-label="主导航">
+    <a class="brand" href="../"><img src="../assets/icon.png" width="36" height="36" alt="">SnipLite</a>
+    <a class="features" href="../#modes">功能介绍</a>
+    <a href="./" aria-current="page">技术支持</a>
+    <a href="../privacy/">隐私政策</a>
+  </nav></header>
+  <main class="doc wrap">
+    <p class="eyebrow">SnipLite 技术支持</p>
+    <h1>使用指南</h1>
+    <p>从 Mac 菜单栏的剪刀图标打开 SnipLite，或直接使用下方的默认快捷键。需要帮助？<a href="#feedback">反馈问题</a></p>
+    <section id="start">
+      <h2>第一次截图</h2>
+      <ol>
+        <li>按 <strong>⇧⌘2</strong>。首次使用时，根据系统提示前往「系统设置 → 隐私与安全性 → 屏幕与系统音频录制」，允许 SnipLite 录制屏幕。若系统提示重新打开应用，按提示操作。</li>
+        <li>再次按 <strong>⇧⌘2</strong>，单击窗口或拖动框选。选中箭头工具，在想指出的地方画一个箭头。</li>
+        <li>按 <strong>⌘C</strong> 复制，在聊天框里按 <strong>⌘V</strong> 粘贴。要保存 PNG，点工具栏的下载按钮。按 Esc 可以取消截图。</li>
+      </ol>
+    </section>
+    <section id="capture">
+      <h2>截图与贴图 · ⇧⌘2</h2>
+      <p>拖动选区边缘的控制点调整范围。点选已有标记可以移动或修改，双击文字重新编辑。按 ⌘Z 撤销，按 ⇧⌘Z 重做。</p>
+      <p>点图钉把截图置顶，滚轮缩放，双击恢复原尺寸。按 ⌘E 重新编辑贴图，按 Esc 关闭贴图。退出应用前，请保存需要保留的图片。</p>
+    </section>
+    <section id="scroll">
+      <h2>滚动截图 · ⌥⇧S</h2>
+      <p>框住一个可滚动的内容区，尽量避开侧边栏和悬浮按钮。慢慢滚动，观察旁边的长图预览。点铅笔可以继续标注，按 Enter 复制长图。</p>
+      <p>手动滚动无需辅助功能权限。要使用自动滚动，请在「偏好设置 → 通用 → 辅助功能（自动滚动）」中点「前往开启」，按引导授权。</p>
+    </section>
+    <section id="record">
+      <h2>区域录屏 · ⌥⇧R</h2>
+      <p>框选后选择 MP4 或 GIF，点「开始录制」。MP4 默认无声，可按需打开系统声音、麦克风或摄像头。GIF 不含声音。</p>
+      <p>录制中可以暂停和继续。结束后按空格预览，拖动时间轴两端裁剪，再按 ⌘S 保存或 ⌘C 复制。</p>
+    </section>
+    <section id="ocr">
+      <h2>提取文字 · ⌥⇧T</h2>
+      <p>框选包含简体中文、繁体中文或英文的区域。识别后可在面板里编辑并复制文字。要翻译，请在普通截图工具栏中选择目标语言，再点翻译。首次使用时，系统可能提示下载语言包。</p>
+    </section>
+    <h2>常见问题</h2>
+    <details><summary>快捷键没有反应怎么办？</summary><p>先从菜单栏点「截图」。如果能正常截图，请在「偏好设置」中换一组与其他应用不冲突的快捷键。如果菜单也不能截图，请检查屏幕录制权限。</p></details>
+    <details><summary>长图中出现灰线或提示「等待对齐」怎么办？</summary><p>灰线表示中间有内容没截到。回滚到已经截过的位置，再缓慢滚过缺口，等预览里的灰线消失后再保存。出现「等待对齐」时，先手动回滚，让相邻画面有足够的重叠。</p></details>
+    <details><summary>为什么按 ⌘S 后只复制了截图？</summary><p>截图时 ⌘S 会使用偏好设置里的输出方式。选择「保存 PNG」或「保存并复制」即可打开保存面板，也可以直接点工具栏的下载按钮。</p></details>
+    <aside class="contact" id="feedback">
+      <h2>反馈问题或建议</h2>
+      <p>请提供 macOS 版本、SnipLite 版本、操作步骤和实际结果。GitHub Issues 对所有人公开，请先移除个人信息、敏感截图和剪贴板内容。</p>
+      <a href="https://github.com/brave723/sniplite-site/issues">查看已有问题</a> ·
+      <a href="https://github.com/brave723/sniplite-site/issues/new">在 GitHub 提交反馈 ↗</a>
+    </aside>
+  </main>
+  <footer><div class="wrap"><span>© 2026 SnipLite</span><a href="../">首页</a><a href="../privacy/">隐私政策</a></div></footer>
+</body>
+</html>

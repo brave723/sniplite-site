@@ -1,0 +1,53 @@
+:root {
+  --ink: #19172b;
+  --muted: #5b5b70;
+  --purple: #6035e7;
+  --line: #e8e8f1;
+  --wash: #f7f7fc;
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  scroll-padding-top: 24px;
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure { margin: 0; }
+a { color: var(--purple); text-underline-offset: .22em; }
+a:hover { color: #3d15bc; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #8451fd; outline-offset: 4px; }
+svg { stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.wrap { width: min(1160px, 89%); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+nav, footer .wrap, .brand, .eyebrow { display: flex; align-items: center; }
+nav, footer .wrap { min-height: 78px; gap: 32px; font-size: .94rem; }
+nav a, footer a { color: inherit; text-decoration: none; }
+nav a:hover, footer a:hover, [aria-current] { color: var(--purple); }
+.brand { margin-right: auto; gap: 10px; font-weight: 730; letter-spacing: -.035em; font-size: 1.42rem; }
+.eyebrow { color: var(--purple); font-weight: 600; font-size: .97rem; gap: 8px; }
+h1, h2, h3 { line-height: 1.3; letter-spacing: -.035em; }
+h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); }
+footer { border-top: 1px solid var(--line); color: var(--muted); }
+footer span { margin-right: auto; }
+.doc { max-width: 760px; padding-block: 64px 92px; }
+.doc h1 { font-size: clamp(2rem, 5vw, 3rem); margin-block: 12px; }
+.doc h2 { font-size: 1.42rem; margin: 36px 0 10px; }
+.doc p, .doc ol, .doc ul { color: var(--muted); margin-block: 10px; }
+.doc ol, .doc ul { padding-left: 1.4em; }
+.doc li + li { margin-top: 8px; }
+.doc .eyebrow { color: var(--purple); }
+.doc strong { color: var(--ink); }
+.doc section { padding-bottom: 8px; }
+.doc :target { border-radius: 8px; background: var(--wash); box-shadow: 0 0 0 12px var(--wash); }
+details { padding-block: 17px; border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; }
+summary::marker { color: var(--purple); }
+.contact { margin-top: 44px; padding: 24px; background: var(--wash); border-radius: 18px; overflow-wrap: anywhere; }
+.contact h2 { margin-top: 0; }
+@media (max-width: 650px) {
+  nav, footer .wrap { font-size: .85rem; gap: 16px; min-height: 66px; }
+  .brand { font-size: 1.18rem; gap: 7px; }
+  .brand img { width: 30px; height: 30px; }
+  .features { display: none; }
+  .doc { padding-block: 36px 60px; }
+}
+@media (max-width: 365px) {
+  nav, footer .wrap { font-size: .8rem; gap: 10px; }
+}
